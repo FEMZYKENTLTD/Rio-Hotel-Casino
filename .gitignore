@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# Tests / coverage
+coverage/
+
+# Env
+.env
+.env.*
+
+# Research scratch (raw image-search downloads; optimised copies live in public/images)
+image-search/
