@@ -66,3 +66,20 @@ hosts at build time, so re-pinging them is done from the deployed site, not CI.
   relies on the checks above; recommend a quick human pass on the deployed URL.
 - Canonical/OG/sitemap URLs target the live deployment `https://rio-hotel-casino.vercel.app/`;
   GitHub Pages remains configured but unenabled (see handover §2).
+
+## Live deployment verification (Vercel production, 2026-12-13)
+
+Deployment `dpl_8CA6W6RTHMTR9zVm17LCaE4q79fU` (commit `15d922e`, branch
+`arena/7f728e90-rio-hotel-casino`) reached **READY / PROMOTED**; production alias
+`https://rio-hotel-casino.vercel.app` assigned. Verified by fetching the live site:
+
+| Check | Result |
+| --- | --- |
+| `/` homepage: title, hero, marquee, sections, internal + external links | ✅ |
+| Deep links `/suites`, `/casino`, `/gallery`, `/about`, `/contact` (SPA rewrite via `vercel.json`) | ✅ |
+| Per-route `<title>`/meta correct on every verified route | ✅ |
+| Images served from `/images/*`; `tel:`, reservations engine, Maps short link present | ✅ |
+
+Two URLs fetched **before** the first rewrite-enabled deployment returned 404 (the deployment
+had no SPA fallback yet); re-fetching them after deployment succeeded — transitional, not a
+code defect.
