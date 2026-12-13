@@ -38,11 +38,18 @@
 
 - **Repository:** https://github.com/FEMZYKENTLTD/Rio-Hotel-Casino
   (branch `arena/7f728e90-rio-hotel-casino`)
-- **Deployment URL:** https://femzykentltd.github.io/Rio-Hotel-Casino/
-  (GitHub Actions workflow builds with `VITE_BASE=/Rio-Hotel-Casino/` and publishes `dist/`;
-  enable **Settings → Pages → Source: GitHub Actions** if not already enabled).
-- **Netlify:** drop the repo in Netlify — `netlify.toml` handles build, publish and SPA fallback.
-  No credentials or tokens exist anywhere in the repository.
+- **Live deployment URL:** https://rio-hotel-casino.vercel.app/ (Vercel, project
+  `rio-hotel-casino`, team `kerifem`, built from branch `arena/7f728e90-rio-hotel-casino`;
+  `vercel.json` supplies the SPA rewrite and headers).
+- **GitHub Pages (prepared, not yet enabled):** the workflow
+  [`.github/workflows/deploy.yml`](../.github/workflows/deploy.yml) builds with
+  `VITE_BASE=/Rio-Hotel-Casino/` and publishes `dist/`, and `public/404.html` handles deep
+  links. Enabling it needs one repository-admin action that this project’s CI token could not
+  perform (Pages settings API returned 403 “Resource not accessible by integration”):
+  **Settings → Pages → Source: GitHub Actions**, plus allowing the branch in
+  **Settings → Environments → github-pages** (currently restricted to `main`).
+- **Netlify:** drop the repo in Netlify — `netlify.toml` handles build, publish and SPA
+  fallback. No credentials or tokens exist anywhere in the repository.
 
 ## 3. How to run it
 

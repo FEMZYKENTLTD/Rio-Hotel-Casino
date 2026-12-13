@@ -6,7 +6,8 @@
 > [Google Maps listing](https://maps.app.goo.gl/z8W3F3FCK7LAB7iw7) and its associated website
 > [riolasvegas.com](https://www.riolasvegas.com/).
 
-**Live (GitHub Pages):** https://femzykentltd.github.io/Rio-Hotel-Casino/
+**Live:** https://rio-hotel-casino.vercel.app/ (Vercel production) ·
+**PR:** https://github.com/FEMZYKENTLTD/Rio-Hotel-Casino/pull/1
 
 ---
 
@@ -86,13 +87,24 @@ npm run build:netlify
 
 ## 7. Deployment
 
-### GitHub Pages (preferred)
+### Vercel (live)
+
+The site is deployed to **https://rio-hotel-casino.vercel.app/** from branch
+`arena/7f728e90-rio-hotel-casino` (project `rio-hotel-casino`, team `kerifem`).
+`vercel.json` provides the SPA rewrite (`/(.*) → /index.html`), cache headers and security
+headers. To redeploy after a push: *Vercel dashboard → project → Deployments → … → Redeploy*,
+or `create_deployment` via the Vercel API with `git_source.ref` set to the branch.
+
+### GitHub Pages (configured, pending repository setting)
 
 1. Push this repository to GitHub (`FEMZYKENTLTD/Rio-Hotel-Casino`).
-2. Repository → **Settings → Pages → Source: GitHub Actions**.
-3. The workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) then runs
+2. Repository → **Settings → Pages → Source: GitHub Actions** (requires repository admin; the
+   CI integration used during this project could not change that setting — all Pages settings
+   API calls returned 403).
+3. Also allow the branch in **Settings → Environments → github-pages → Deployment branches**
+   (currently restricted to `main`), or merge PR #1 and deploy from `main`.
+4. The workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) then runs
    type-check → lint → route checks → render smoke test → build, and publishes `dist/`.
-4. Site appears at `https://femzykentltd.github.io/Rio-Hotel-Casino/`.
 
 Deep links are supported on GitHub Pages via the `public/404.html` + inline
 restore-script pattern (spa-github-pages), so `/Rio-Hotel-Casino/suites` loads directly.

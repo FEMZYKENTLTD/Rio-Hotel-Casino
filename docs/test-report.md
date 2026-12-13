@@ -64,4 +64,5 @@ hosts at build time, so re-pinging them is done from the deployed site, not CI.
 
 - No headless-browser screenshot pass (browser binaries unavailable in the sandbox) — visual QA
   relies on the checks above; recommend a quick human pass on the deployed URL.
-- `og:image` and sitemap URLs assume the GitHub Pages URL `https://femzykentltd.github.io/Rio-Hotel-Casino/`.
+- Canonical/OG/sitemap URLs target the live deployment `https://rio-hotel-casino.vercel.app/`;
+  GitHub Pages remains configured but unenabled (see handover §2).
