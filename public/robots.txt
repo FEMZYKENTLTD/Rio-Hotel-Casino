@@ -1,0 +1,5 @@
+# robots.txt — Rio Hotel & Casino (proposed website concept)
+User-agent: *
+Allow: /
+
+Sitemap: https://rio-hotel-casino.vercel.app/sitemap.xml

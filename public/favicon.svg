@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Rio Hotel & Casino">
+  <rect width="64" height="64" rx="14" fill="#0B0A0F" />
+  <path
+    d="M8 26 Q8 16 19 16 H45 Q56 16 56 26 Q56 36 44 38.5 Q38 39.5 32 34.5 Q26 39.5 20 38.5 Q8 36 8 26 Z"
+    fill="#E8B968"
+  />
+  <ellipse cx="21.5" cy="26" rx="5.4" ry="3.7" fill="#0B0A0F" />
+  <ellipse cx="42.5" cy="26" rx="5.4" ry="3.7" fill="#0B0A0F" />
+  <path d="M32 34.5 Q35 44 43 47 Q36 48 32 44 Q28 48 21 47 Q29 44 32 34.5 Z" fill="#E0218A" />
+  <circle cx="8" cy="26" r="2.4" fill="#E0218A" />
+  <circle cx="56" cy="26" r="2.4" fill="#E0218A" />
+</svg>

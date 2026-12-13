@@ -1,0 +1,43 @@
+{
+  "name": "rio-hotel-casino-website",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Proposed website concept for Rio Hotel & Casino, Las Vegas — a KERIFEM DIGITAL VENTURES project.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "build:netlify": "tsc -b && cross-env VITE_BASE=/ vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "typecheck": "tsc -b",
+    "check:routes": "node scripts/check-routes.mjs",
+    "render:smoke": "node scripts/render-smoke.mjs",
+    "test": "npm run typecheck && npm run lint && npm run check:routes && npm run render:smoke"
+  },
+  "license": "UNLICENSED",
+  "dependencies": {
+    "lucide-react": "^0.545.0",
+    "motion": "^12.23.24",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.11.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.37.0",
+    "@tailwindcss/vite": "^4.1.18",
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.2",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.0",
+    "cross-env": "^7.0.3",
+    "eslint": "^9.37.0",
+    "eslint-plugin-react-hooks": "^6.1.1",
+    "eslint-plugin-react-refresh": "^0.5.0",
+    "globals": "^16.5.0",
+    "tailwindcss": "^4.1.18",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.46.4",
+    "vite": "^7.2.2"
+  }
+}

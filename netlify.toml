@@ -1,0 +1,22 @@
+# Netlify configuration — alternative host for the Rio Hotel & Casino concept site.
+# Build uses VITE_BASE=/ (Netlify serves from the domain root).
+[build]
+  command = "npm run build:netlify"
+  publish = "dist"
+
+# Single-page-app fallback: serve index.html for every route.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
