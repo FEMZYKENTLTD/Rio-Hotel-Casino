@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rio-hotel-casino.vercel.app/sitemap.xml
+Sitemap: https://femzykentltd.github.io/Rio-Hotel-Casino/sitemap.xml

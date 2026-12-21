@@ -6,7 +6,8 @@
 > [Google Maps listing](https://maps.app.goo.gl/z8W3F3FCK7LAB7iw7) and its associated website
 > [riolasvegas.com](https://www.riolasvegas.com/).
 
-**Live:** https://rio-hotel-casino.vercel.app/ (Vercel production) ·
+**Live:** https://femzykentltd.github.io/Rio-Hotel-Casino/ (GitHub Pages, primary) ·
+**Mirror:** https://rio-hotel-casino.vercel.app/ (Vercel) ·
 **PR:** https://github.com/FEMZYKENTLTD/Rio-Hotel-Casino/pull/1
 
 ---
@@ -87,38 +88,28 @@ npm run build:netlify
 
 ## 7. Deployment
 
-### Vercel (live)
+### GitHub Pages (primary, live)
 
-The site is deployed to **https://rio-hotel-casino.vercel.app/** from branch
-`arena/7f728e90-rio-hotel-casino` (project `rio-hotel-casino`, team `kerifem`).
-`vercel.json` provides the SPA rewrite (`/(.*) → /index.html`), cache headers and security
-headers. To redeploy after a push: *Vercel dashboard → project → Deployments → … → Redeploy*,
-or `create_deployment` via the Vercel API with `git_source.ref` set to the branch.
+**https://femzykentltd.github.io/Rio-Hotel-Casino/** — built and published by
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) on every push to `main`:
+type-check → lint → route checks → render smoke test → build (`VITE_BASE=/Rio-Hotel-Casino/`)
+→ publish `dist/`. Deep links work via the `public/404.html` + inline restore-script pattern
+(spa-github-pages), so `/Rio-Hotel-Casino/suites` loads directly. Repository setting:
+**Settings → Pages → Source: GitHub Actions** (enabled 2026-12-13).
 
-### GitHub Pages (configured, pending repository setting)
+### Vercel (mirror, live)
 
-1. Push this repository to GitHub (`FEMZYKENTLTD/Rio-Hotel-Casino`).
-2. Repository → **Settings → Pages → Source: GitHub Actions** (requires repository admin; the
-   CI integration used during this project could not change that setting — all Pages settings
-   API calls returned 403).
-3. Also allow the branch in **Settings → Environments → github-pages → Deployment branches**
-   (currently restricted to `main`), or merge PR #1 and deploy from `main`.
-4. The workflow [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) then runs
-   type-check → lint → route checks → render smoke test → build, and publishes `dist/`.
-
-Deep links are supported on GitHub Pages via the `public/404.html` + inline
-restore-script pattern (spa-github-pages), so `/Rio-Hotel-Casino/suites` loads directly.
+**https://rio-hotel-casino.vercel.app/** — project `rio-hotel-casino` (team `kerifem`),
+built from the feature branch; `vercel.json` provides the SPA rewrite
+(`/(.*) → /index.html`), cache headers and security headers. Redeploy after a push:
+*Vercel dashboard → Deployments → … → Redeploy*, or the Vercel API `create_deployment`
+with `git_source.ref` set to the branch. Canonical/SEO URLs point at the GitHub Pages
+address above; the Vercel copy is a convenience mirror.
 
 ### Netlify (alternative)
 
 `netlify.toml` is included: build `npm run build:netlify`, publish `dist/`, SPA redirect
 `/* → /index.html 200`. No account or token is stored in this repository.
-
-### Vercel (optional)
-
-If Vercel capacity exists later: Framework **Vite**, build `npm run build`,
-output `dist`, environment variable `VITE_BASE=/`. Not configured here — no accounts were
-created for this project.
 
 ## 8. Project structure
 

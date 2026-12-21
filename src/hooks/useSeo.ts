@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 
-const BASE = 'https://rio-hotel-casino.vercel.app';
+const BASE = 'https://femzykentltd.github.io/Rio-Hotel-Casino';
 
 function setMeta(selector: string, attr: string, value: string, content: string) {
   let el = document.head.querySelector<HTMLMetaElement>(selector);

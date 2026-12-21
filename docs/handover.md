@@ -37,17 +37,17 @@
 ## 2. Repository & deployment
 
 - **Repository:** https://github.com/FEMZYKENTLTD/Rio-Hotel-Casino
-  (branch `arena/7f728e90-rio-hotel-casino`)
-- **Live deployment URL:** https://rio-hotel-casino.vercel.app/ (Vercel, project
-  `rio-hotel-casino`, team `kerifem`, built from branch `arena/7f728e90-rio-hotel-casino`;
-  `vercel.json` supplies the SPA rewrite and headers).
-- **GitHub Pages (prepared, not yet enabled):** the workflow
-  [`.github/workflows/deploy.yml`](../.github/workflows/deploy.yml) builds with
-  `VITE_BASE=/Rio-Hotel-Casino/` and publishes `dist/`, and `public/404.html` handles deep
-  links. Enabling it needs one repository-admin action that this project’s CI token could not
-  perform (Pages settings API returned 403 “Resource not accessible by integration”):
-  **Settings → Pages → Source: GitHub Actions**, plus allowing the branch in
-  **Settings → Environments → github-pages** (currently restricted to `main`).
+  (feature branch `arena/7f728e90-rio-hotel-casino`, merged to `main` via PR #1)
+- **Primary live URL (GitHub Pages):** https://femzykentltd.github.io/Rio-Hotel-Casino/
+  — workflow [`.github/workflows/deploy.yml`](../.github/workflows/deploy.yml) builds with
+  `VITE_BASE=/Rio-Hotel-Casino/` and publishes `dist/` on every push to `main`; deep links
+  handled by `public/404.html` + inline restore script. Repository setting
+  **Settings → Pages → Source: GitHub Actions** is enabled. (The Pages/environment settings
+  APIs returned 403 for this project's CI token, so the source switch was done manually in
+  the GitHub UI.)
+- **Mirror live URL (Vercel):** https://rio-hotel-casino.vercel.app/ (project
+  `rio-hotel-casino`, team `kerifem`; `vercel.json` supplies the SPA rewrite and headers).
+  Canonical/SEO URLs point at the GitHub Pages address.
 - **Netlify:** drop the repo in Netlify — `netlify.toml` handles build, publish and SPA
   fallback. No credentials or tokens exist anywhere in the repository.
 

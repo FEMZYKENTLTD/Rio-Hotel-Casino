@@ -64,8 +64,9 @@ hosts at build time, so re-pinging them is done from the deployed site, not CI.
 
 - No headless-browser screenshot pass (browser binaries unavailable in the sandbox) — visual QA
   relies on the checks above; recommend a quick human pass on the deployed URL.
-- Canonical/OG/sitemap URLs target the live deployment `https://rio-hotel-casino.vercel.app/`;
-  GitHub Pages remains configured but unenabled (see handover §2).
+- Canonical/OG/sitemap URLs target the primary deployment
+  `https://femzykentltd.github.io/Rio-Hotel-Casino/`; the Vercel mirror
+  `https://rio-hotel-casino.vercel.app/` serves the same build as a convenience URL.
 
 ## Live deployment verification (Vercel production, 2026-12-13)
 
