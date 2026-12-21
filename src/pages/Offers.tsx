@@ -6,6 +6,7 @@ import { PageHero } from '../components/ui/PageHero';
 import { SectionHeading } from '../components/ui/SectionHeading';
 import { Reveal } from '../components/ui/Reveal';
 import { CTABook } from '../components/ui/CTABook';
+import { asset } from '../lib/asset';
 
 export function Offers() {
   useSeo(
@@ -20,7 +21,7 @@ export function Offers() {
         eyebrow="Offers"
         title="Just right off the Strip. Right on value."
         lede="Explore Rio’s hotel deals, designed with value in mind — save up to 45% on huge classic rooms and newly remodeled suites. Parking is always free."
-        image="images/skyline-rio-led.jpg"
+        image={asset('images/skyline-rio-led.jpg')}
         imageAlt="Rio’s illuminated towers on the Las Vegas skyline at dusk"
       >
         <a

@@ -6,6 +6,7 @@ import { PageHero } from '../components/ui/PageHero';
 import { SectionHeading } from '../components/ui/SectionHeading';
 import { Reveal } from '../components/ui/Reveal';
 import { Lightbox } from '../components/ui/Lightbox';
+import { asset } from '../lib/asset';
 
 export function Gallery() {
   useSeo(
@@ -24,7 +25,7 @@ export function Gallery() {
         eyebrow="Gallery"
         title="See the Rio."
         lede="A look across the resort — the marquee, the suites, the floor, the pool and the shows."
-        image="images/hero-exterior.jpg"
+        image={asset('images/hero-exterior.jpg')}
         imageAlt="The glowing Rio marquee at dusk with a guest in the foreground"
       />
 

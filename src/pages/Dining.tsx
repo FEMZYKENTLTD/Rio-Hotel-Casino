@@ -8,6 +8,7 @@ import { SectionHeading } from '../components/ui/SectionHeading';
 import { FilterTabs } from '../components/ui/FilterTabs';
 import { Reveal } from '../components/ui/Reveal';
 import { CTABook } from '../components/ui/CTABook';
+import { asset } from '../lib/asset';
 
 const kindMeta: Record<DiningKind, string> = {
   restaurant: 'Restaurant',
@@ -40,7 +41,7 @@ export function Dining() {
         eyebrow="Food & drink"
         title="Flavor, flat-out fun."
         lede="Rio restaurants have something for everyone — casual classics to new favorites. The Google listing records 19 food & drink destinations inside the resort."
-        image="images/dining-kitchen-table.jpg"
+        image={asset('images/dining-kitchen-table.jpg')}
         imageAlt="Dishes served at The Kitchen Table at Rio Hotel & Casino"
       >
         <a
@@ -133,7 +134,7 @@ export function Dining() {
           <Reveal>
             <div className="overflow-hidden rounded-2xl">
               <img
-                src="images/dining-luckleys.jpg"
+                src={asset('images/dining-luckleys.jpg')}
                 alt="Sliders served at the resort’s tavern grill"
                 className="aspect-[16/10] w-full object-cover"
               />
@@ -178,7 +179,7 @@ export function Dining() {
       <CTABook
         title="Dinner with a view."
         text="High Stakes Vegas sits atop the Masquerade Tower with 180-degree views — reserve through the official venue page."
-        image="images/dining-highstakes-view.jpg"
+        image={asset('images/dining-highstakes-view.jpg')}
       />
     </>
   );

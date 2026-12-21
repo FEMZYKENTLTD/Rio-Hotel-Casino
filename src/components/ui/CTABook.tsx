@@ -1,5 +1,6 @@
 import { Phone, CalendarCheck } from 'lucide-react';
 import { business } from '../../data/business';
+import { asset } from '../../lib/asset';
 
 interface CTABookProps {
   title?: string;
@@ -11,7 +12,7 @@ interface CTABookProps {
 export function CTABook({
   title = 'Your Vegas moment starts here.',
   text = 'Check live availability directly with the resort — free parking, remodeled suites and rates up to 45% off when offers apply.',
-  image = 'images/skyline-rio.jpg',
+  image = asset('images/skyline-rio.jpg'),
 }: CTABookProps) {
   return (
     <section className="relative isolate overflow-hidden">

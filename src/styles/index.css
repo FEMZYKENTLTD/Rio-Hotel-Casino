@@ -4,17 +4,19 @@
   --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
   --font-sans: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif;
 
-  --color-noir: #0b0a0f;
-  --color-ink: #121019;
-  --color-coal: #1a1723;
-  --color-smoke: #2a2438;
+  /* Luminous dark palette — lifted from near-black to glowing indigo-plum so the
+     dark sections read brighter and more eye-catching (gold/flamingo accents pop). */
+  --color-noir: #17122b;
+  --color-ink: #221b40;
+  --color-coal: #2f2654;
+  --color-smoke: #463b72;
   --color-cream: #f5efe6;
-  --color-mist: #a9a2b8;
-  --color-gold: #e8b968;
-  --color-gold-deep: #c99a3f;
-  --color-flamingo: #ff4d6d;
-  --color-fuchsia: #e0218a;
-  --color-lagoon: #3fc1c9;
+  --color-mist: #c6bfd0;
+  --color-gold: #f8d084;
+  --color-gold-deep: #ebb85e;
+  --color-flamingo: #ff7b95;
+  --color-fuchsia: #ff4db8;
+  --color-lagoon: #67e3eb;
 }
 
 @layer base {
@@ -43,6 +45,33 @@
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     overflow-x: hidden;
+  }
+
+  /* Ambient light wash: fixed glow behind all content so the dark canvas feels
+     luminous instead of flat. Paints above the (canvas-propagated) body color,
+     below every element. */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+      radial-gradient(
+        55rem 38rem at 88% -8%,
+        color-mix(in srgb, var(--color-gold) 15%, transparent),
+        transparent 68%
+      ),
+      radial-gradient(
+        48rem 34rem at -8% 34%,
+        color-mix(in srgb, var(--color-flamingo) 11%, transparent),
+        transparent 70%
+      ),
+      radial-gradient(
+        42rem 30rem at 55% 112%,
+        color-mix(in srgb, var(--color-fuchsia) 9%, transparent),
+        transparent 70%
+      );
   }
 
   ::selection {
@@ -152,4 +181,24 @@
 }
 .no-scrollbar::-webkit-scrollbar {
   display: none;
+}
+
+/* Eye-catching glow wash on every opaque dark surface. Unlayered on purpose:
+   it only sets background-image, so it composes with Tailwind's background-color
+   and never conflicts with gradient utilities (verified: no element combines
+   these classes with from-/via-/to-). */
+.bg-noir,
+.bg-ink,
+.bg-coal {
+  background-image:
+    radial-gradient(
+      42rem 26rem at 88% 0%,
+      color-mix(in srgb, var(--color-gold) 8%, transparent),
+      transparent 70%
+    ),
+    radial-gradient(
+      36rem 26rem at 0% 100%,
+      color-mix(in srgb, var(--color-flamingo) 7%, transparent),
+      transparent 72%
+    );
 }

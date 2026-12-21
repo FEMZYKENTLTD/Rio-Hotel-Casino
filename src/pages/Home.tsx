@@ -9,6 +9,7 @@ import { Reveal } from '../components/ui/Reveal';
 import { SectionHeading } from '../components/ui/SectionHeading';
 import { StatCounter } from '../components/ui/StatCounter';
 import { RatingBadge } from '../components/ui/RatingBadge';
+import { asset } from '../lib/asset';
 
 const heroFacts = [
   { icon: Star, text: `${business.listing.rating} ★ · ${business.listing.reviewCount.toLocaleString()} Google reviews` },
@@ -21,7 +22,7 @@ const experiences = [
     to: '/suites',
     title: 'Suites & Villas',
     text: '1,500+ newly remodeled suites from 582 sq. ft. up to rooftop retreats with private pools.',
-    image: 'images/suite-strip-view.jpg',
+    image: asset('images/suite-strip-view.jpg'),
     alt: 'Remodeled king suite with Strip-view windows and corner tub',
     span: 'lg:col-span-7 lg:row-span-2',
     height: 'h-[420px] lg:h-full lg:min-h-[560px]',
@@ -30,7 +31,7 @@ const experiences = [
     to: '/casino',
     title: 'The Casino',
     text: 'A 150,000 sq. ft. floor with 800+ new slots, table games 24/7 and Nevada’s largest sports wagering menu.',
-    image: 'images/casino-baccarat.jpg',
+    image: asset('images/casino-baccarat.jpg'),
     alt: 'Guests laughing at a baccarat table on the Rio casino floor',
     span: 'lg:col-span-5',
     height: 'h-[380px] lg:h-[270px]',
@@ -39,7 +40,7 @@ const experiences = [
     to: '/dining',
     title: 'Dining & Nightlife',
     text: 'From chef-driven steakhouse High Stakes Vegas to the Canteen Food Hall and rooftop VooDoo Lounge.',
-    image: 'images/dining-highstakes-table.jpg',
+    image: asset('images/dining-highstakes-table.jpg'),
     alt: 'Table setting at High Stakes Vegas steakhouse',
     span: 'lg:col-span-5',
     height: 'h-[380px] lg:h-[270px]',
@@ -60,7 +61,7 @@ export function Home() {
       {/* ------------------------------------------------------------- hero */}
       <section className="relative isolate min-h-[94vh] overflow-hidden">
         <motion.img
-          src="images/hero-exterior.jpg"
+          src={asset('images/hero-exterior.jpg')}
           alt="A guest in front of the glowing Rio marquee at dusk in Las Vegas"
           className="absolute inset-0 -z-10 h-full w-full object-cover object-[70%_center]"
           initial={{ scale: 1.1 }}
@@ -178,7 +179,7 @@ export function Home() {
           <Reveal className="relative">
             <div className="overflow-hidden rounded-2xl">
               <motion.img
-                src="images/skyline-rio-led.jpg"
+                src={asset('images/skyline-rio-led.jpg')}
                 alt="Rio’s towers illuminated in pink LED light against the evening Las Vegas sky"
                 className="aspect-[4/3] w-full object-cover"
                 whileHover={{ scale: 1.03 }}
@@ -300,7 +301,7 @@ export function Home() {
             aria-label="Entertainment — learn more"
           >
             <img
-              src="images/show-wow-stage.jpg"
+              src={asset('images/show-wow-stage.jpg')}
               alt="Performers mid-air on stage during WOW – The Vegas Spectacular"
               className="h-[300px] w-full object-cover transition-transform duration-700 group-hover:scale-105 md:h-[360px]"
             />
@@ -449,7 +450,7 @@ export function Home() {
       {/* ------------------------------------------------------------ pool */}
       <section className="relative isolate overflow-hidden">
         <img
-          src="images/pool-hero.jpg"
+          src={asset('images/pool-hero.jpg')}
           alt="A guest walking past colorful umbrellas at the Ipanema Pool"
           className="absolute inset-0 -z-10 h-full w-full object-cover"
         />

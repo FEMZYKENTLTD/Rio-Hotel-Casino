@@ -6,6 +6,7 @@ import { SectionHeading } from '../components/ui/SectionHeading';
 import { Reveal } from '../components/ui/Reveal';
 import { StatCounter } from '../components/ui/StatCounter';
 import { CTABook } from '../components/ui/CTABook';
+import { asset } from '../lib/asset';
 
 const storyParagraphs = [
   'An icon reborn! Rio Hotel & Casino is a vibrant oasis a mile from the famed Las Vegas Strip on Flamingo Road. Boasting newly renovated 580 square-foot guest rooms, a new 3-acre pool paradise, an energetic 150,000 square-foot casino, and a massive convention and meeting complex, Rio delivers the complete Las Vegas experience to its guests.',
@@ -26,7 +27,7 @@ export function About() {
         eyebrow="About"
         title="Dreaming up a new Rio."
         lede={business.listing.description}
-        image="images/skyline-rio.jpg"
+        image={asset('images/skyline-rio.jpg')}
         imageAlt="Aerial view of the Rio towers on the Las Vegas skyline"
       />
 
@@ -192,7 +193,7 @@ export function About() {
       <CTABook
         title="Let’s get reacquainted."
         text="Everyone in Vegas knows Rio — fresh changes are underway. Book direct and see the new resort for yourself."
-        image="images/skyline-rio-led.jpg"
+        image={asset('images/skyline-rio-led.jpg')}
       />
     </>
   );

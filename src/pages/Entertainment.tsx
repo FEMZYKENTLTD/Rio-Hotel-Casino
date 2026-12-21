@@ -8,6 +8,7 @@ import { Reveal } from '../components/ui/Reveal';
 import { RatingBadge } from '../components/ui/RatingBadge';
 import { Accordion } from '../components/ui/Accordion';
 import { CTABook } from '../components/ui/CTABook';
+import { asset } from '../lib/asset';
 
 const policiesFaq = [
   { question: 'What should I know before attending a Rio show?', answer: showPolicies.join(' ') },
@@ -29,7 +30,7 @@ export function Entertainment() {
         eyebrow="Entertainment"
         title="The rhythm of Vegas."
         lede="Surprise yourself with music, magic, cheeky thrills — and the longest running headliners in Las Vegas history."
-        image="images/show-wow-stage.jpg"
+        image={asset('images/show-wow-stage.jpg')}
         imageAlt="Performers flying mid-air on stage during WOW – The Vegas Spectacular"
       >
         <a
@@ -180,7 +181,7 @@ export function Entertainment() {
       <CTABook
         title="Make it a night out."
         text="Pair a show with dinner at High Stakes Vegas — then head back to your remodeled suite, one mile from the Strip."
-        image="images/show-penn-teller.jpg"
+        image={asset('images/show-penn-teller.jpg')}
       />
     </>
   );

@@ -5,6 +5,7 @@ import { PageHero } from '../components/ui/PageHero';
 import { SectionHeading } from '../components/ui/SectionHeading';
 import { Reveal } from '../components/ui/Reveal';
 import { CTABook } from '../components/ui/CTABook';
+import { asset } from '../lib/asset';
 
 export function Recreation() {
   useSeo(
@@ -19,7 +20,7 @@ export function Recreation() {
         eyebrow="Recreation"
         title="Make a splash."
         lede="A newly revamped 3-acre, Brazilian-inspired pool oasis — plus mini golf, a renovated fitness center and more inside the resort."
-        image="images/pool-hero.jpg"
+        image={asset('images/pool-hero.jpg')}
         imageAlt="A guest walking past colorful umbrellas at the Ipanema Pool"
       />
 
@@ -132,7 +133,7 @@ export function Recreation() {
       <CTABook
         title="Sun, palms and cabanas."
         text="Book your stay direct — pool access is included with the nightly resort fee when the season is open."
-        image="images/pool-cabana.jpg"
+        image={asset('images/pool-cabana.jpg')}
       />
     </>
   );
