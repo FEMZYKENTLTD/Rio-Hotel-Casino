@@ -9,6 +9,7 @@ import { FilterTabs } from '../components/ui/FilterTabs';
 import { Reveal } from '../components/ui/Reveal';
 import { Accordion } from '../components/ui/Accordion';
 import { CTABook } from '../components/ui/CTABook';
+import { asset } from '../lib/asset';
 
 const faqs = [
   {
@@ -85,7 +86,7 @@ export function Suites() {
         eyebrow="Stay"
         title="Go beyond."
         lede="More than 1,500 rooms and suites have been newly remodeled for you to enjoy — from 582 sq. ft. suites to rooftop retreats with private pools."
-        image="images/suite-strip-view.jpg"
+        image={asset('images/suite-strip-view.jpg')}
         imageAlt="Remodeled king suite with corner tub and floor-to-ceiling Strip-view windows"
       >
         <a

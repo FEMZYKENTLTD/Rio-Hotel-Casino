@@ -8,6 +8,7 @@ import { Reveal } from '../components/ui/Reveal';
 import { StatCounter } from '../components/ui/StatCounter';
 import { Accordion } from '../components/ui/Accordion';
 import { CTABook } from '../components/ui/CTABook';
+import { asset } from '../lib/asset';
 
 const faqs = [
   {
@@ -52,7 +53,7 @@ export function Casino() {
         eyebrow="Casino"
         title="Play your way."
         lede="An energetic 150,000 square-foot casino floor — more new games, more ways to play, and more ways to earn with Rio Rewards."
-        image="images/casino-table.jpg"
+        image={asset('images/casino-table.jpg')}
         imageAlt="Guests playing at a table on the Rio casino floor"
       >
         <a
@@ -219,7 +220,7 @@ export function Casino() {
       <CTABook
         title="Ready to play?"
         text="Book your stay direct — free parking, remodeled suites and the casino floor open 24/7."
-        image="images/casino-baccarat.jpg"
+        image={asset('images/casino-baccarat.jpg')}
       />
     </>
   );

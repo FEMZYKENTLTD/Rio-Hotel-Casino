@@ -5,6 +5,8 @@
  * where no description exists, none is invented.
  */
 
+import { asset } from '../lib/asset';
+
 export type RoomCategory = 'remodeled' | 'premier' | 'signature' | 'villas';
 
 export interface Room {
@@ -48,7 +50,7 @@ export const rooms: Room[] = [
     id: 'remodeled-king',
     name: 'Remodeled King Suite',
     category: 'remodeled',
-    image: 'images/suite-king.jpg',
+    image: asset('images/suite-king.jpg'),
     description:
       'A reimagined 582+ sq. ft. suite with one king bed and all-new furnishings and fittings. Walk-in shower, 65-inch TV, sectional sofa with queen-sized pull-out bed, floor-to-ceiling windows and a mini-refrigerator.',
     features: ['582+ sq. ft.', '1 king bed', 'Walk-in shower', '65" TV', 'Queen pull-out sofa', 'Mini-fridge'],
@@ -58,7 +60,7 @@ export const rooms: Room[] = [
     id: 'remodeled-2-queens',
     name: 'Remodeled 2 Queens Suite',
     category: 'remodeled',
-    image: 'images/suite-detail.jpg',
+    image: asset('images/suite-detail.jpg'),
     description:
       'A newly renovated 582+ sq. ft. suite with two queen beds and all-new furnishings and fittings, with the same walk-in shower, 65-inch TV, sectional sofa with pull-out and floor-to-ceiling windows.',
     features: ['582+ sq. ft.', '2 queen beds', 'Walk-in shower', '65" TV', 'Queen pull-out sofa', 'Mini-fridge'],
@@ -68,7 +70,7 @@ export const rooms: Room[] = [
     id: 'remodeled-strip-view',
     name: 'Remodeled King Suite — Strip View',
     category: 'remodeled',
-    image: 'images/suite-strip-view.jpg',
+    image: asset('images/suite-strip-view.jpg'),
     description:
       'Sweeping views of the Las Vegas Strip from a refreshed 582+ sq. ft. suite with a king bed, all-new furnishings, walk-in shower, 65-inch TV, sectional sofa with pull-out and floor-to-ceiling windows.',
     features: ['Strip view', '582+ sq. ft.', '1 king bed', 'High-floor options', 'Walk-in shower', '65" TV'],
@@ -78,7 +80,7 @@ export const rooms: Room[] = [
     id: 'premier-1br',
     name: 'Premier One-Bedroom Suite',
     category: 'premier',
-    image: 'images/suite-wide.jpg',
+    image: asset('images/suite-wide.jpg'),
     description:
       'One-bedroom suites over 1,100 sq. ft. with a king bed, one-and-a-half bathrooms and a separate living and dining area. Mini-refrigerator, flat-screen TVs with On Demand movies, large spa tub, walk-in shower, robes and double vanity.',
     features: ['1,100+ sq. ft.', '1 king bed', '1.5 bathrooms', 'Separate living & dining', 'Spa tub', 'Double vanity'],
@@ -88,7 +90,7 @@ export const rooms: Room[] = [
     id: 'premier-strip',
     name: 'Premier Suite — Strip View',
     category: 'premier',
-    image: 'images/suite-strip-view.jpg',
+    image: asset('images/suite-strip-view.jpg'),
     description:
       'The one-bedroom premier layout with magnificent views of the Las Vegas Strip — over 1,100 sq. ft. with a king bed, one-and-a-half bathrooms and separate living and dining areas.',
     features: ['Strip view', '1,100+ sq. ft.', '1 king bed', '1.5 bathrooms', 'Spa tub', 'Living & dining'],
@@ -98,7 +100,7 @@ export const rooms: Room[] = [
     id: 'chairman',
     name: 'Chairman Suite',
     category: 'signature',
-    image: 'images/suite-wide.jpg',
+    image: asset('images/suite-wide.jpg'),
     description:
       'A rooftop suite in the Masquerade Tower, 4,500–5,100 sq. ft., with a private pool and mountain views, a one-bedroom king suite, one-and-a-half bathrooms, round dining table, bar, pool table, arcade games, billiards and a jacuzzi tub.',
     features: ['4,500–5,100 sq. ft.', 'Private pool', 'Pool table & arcade', 'Bar', 'Jacuzzi tub', 'Mountain views'],
@@ -108,7 +110,7 @@ export const rooms: Room[] = [
     id: 'presidential',
     name: 'Presidential Suite',
     category: 'signature',
-    image: 'images/suite-detail.jpg',
+    image: asset('images/suite-detail.jpg'),
     description:
       'Rooftop Masquerade Tower suite of 4,500–5,100 sq. ft. with a private pool and mountain views, king bedroom, one-and-a-half bathrooms, a 12–16 seat dining room, bar, multimedia living room, fireplace, upgraded bath amenities and jacuzzi tub.',
     features: ['4,500–5,100 sq. ft.', 'Private pool', 'Seats 12–16', 'Fireplace', 'Bar', 'Jacuzzi tub'],
@@ -118,7 +120,7 @@ export const rooms: Room[] = [
     id: 'palazzo-villas',
     name: 'Palazzo Villas',
     category: 'villas',
-    image: 'images/suite-king.jpg',
+    image: asset('images/suite-king.jpg'),
     description:
       'One-, two-, three- and six-bedroom Palazzo Villa configurations are offered for groups and extended stays.',
     features: ['1–6 bedrooms', 'Villa-style living', 'Group-friendly'],
@@ -128,7 +130,7 @@ export const rooms: Room[] = [
     id: 'penthouses',
     name: 'Penthouses',
     category: 'villas',
-    image: 'images/suite-wide.jpg',
+    image: asset('images/suite-wide.jpg'),
     description: 'Penthouse-level accommodations at Rio Hotel & Casino.',
     features: ['Top-floor living', 'Premium views'],
     detailUrl: 'https://www.riolasvegas.com/rooms/penthouses',
@@ -150,25 +152,25 @@ export const casinoGames: CasinoGame[] = [
     name: 'Table Games',
     description:
       'Try your hand at a favorite table game, from baccarat to blackjack, roulette to craps — open 24 hours a day, seven days a week.',
-    image: 'images/casino-baccarat.jpg',
+    image: asset('images/casino-baccarat.jpg'),
   },
   {
     id: 'slots',
     name: 'Slots',
     description: 'Take a spin with over 800 new slot machines, from the classic reels to the newest titles.',
-    image: 'images/casino-high-limit.jpg',
+    image: asset('images/casino-high-limit.jpg'),
   },
   {
     id: 'sportsbook',
     name: 'William Hill Sportsbook',
     description: 'Nevada’s largest sports wagering menu, plus the Race & Sportsbook Bar on the floor.',
-    image: 'images/casino-craps.jpg',
+    image: asset('images/casino-craps.jpg'),
   },
   {
     id: 'baccarat-room',
     name: 'Baccarat Room',
     description: 'Rio’s new Baccarat Room is open to everyone — no invitation required.',
-    image: 'images/casino-dragon-lair.jpg',
+    image: asset('images/casino-dragon-lair.jpg'),
   },
 ];
 
@@ -208,7 +210,7 @@ export const venues: Venue[] = [
     tag: 'Steakhouse · Masquerade Tower',
     description:
       'In partnership with acclaimed local chef James Trees, High Stakes revives the classic American steakhouse with 180-degree views of the Strip and valley, unique beef ranch selections, game meats, dramatic seafood towers and show-stopping desserts.',
-    image: 'images/dining-highstakes-table.jpg',
+    image: asset('images/dining-highstakes-table.jpg'),
     detailUrl: 'https://www.riolasvegas.com/restaurants/highstakes',
   },
   {
@@ -218,7 +220,7 @@ export const venues: Venue[] = [
     tag: 'Breakfast & lunch',
     description:
       'Breakfast and lunch classics with a modern spin and a spirited beverage program — home of the 2-for-1 mimosas included with the resort fee.',
-    image: 'images/dining-kitchen-table.jpg',
+    image: asset('images/dining-kitchen-table.jpg'),
     detailUrl: 'https://www.riolasvegas.com/restaurants/thekitchentable',
   },
   {
@@ -271,7 +273,7 @@ export const venues: Venue[] = [
     tag: 'Stack’d Burger · Tokyo Bites · Tender Crush · Tony Luke’s · Shogun Ramen',
     description:
       'The most recent addition to Rio’s food and beverage line-up — a food hall hosting five concepts under one roof.',
-    image: 'images/dining-food.jpg',
+    image: asset('images/dining-food.jpg'),
     detailUrl: 'https://www.riolasvegas.com/canteen-food-hall',
   },
   {
@@ -399,7 +401,7 @@ export const shows: Show[] = [
     tag: 'Penn & Teller Theater · Floor 1',
     description:
       'Edgy. Provocative. Hilarious. The “Bad Boys of Magic” offer decades of Vegas showmanship with new creative twists.',
-    image: 'images/show-penn-teller.jpg',
+    image: asset('images/show-penn-teller.jpg'),
     rating: { value: 4.6, reviews: 5028 },
     detailUrl: 'https://www.riolasvegas.com/shows/penn-teller',
   },
@@ -409,7 +411,7 @@ export const shows: Show[] = [
     tag: 'Circus · Floor 1 · Opens 5 PM',
     description:
       'An awe-inspiring delight and Best of Las Vegas award winner — 30+ performers fly, flip, dance, and defy the imagination.',
-    image: 'images/show-wow.jpg',
+    image: asset('images/show-wow.jpg'),
     rating: { value: 4.5, reviews: 1931 },
     detailUrl: 'https://www.riolasvegas.com/shows/wow-the-vegas-spectacular',
   },
@@ -500,7 +502,7 @@ export const recreationItems: RecreationItem[] = [
     tag: '3-acre oasis · Seasonal',
     description:
       'A newly revamped 3-acre, Brazilian-inspired pool oasis with swaying palms, lush tropical plants, colorful umbrellas and a festive atmosphere — four distinct pool areas, hot tubs, all-new spacious cabanas, plush daybeds and comfortable loungers.',
-    image: 'images/pool-hero.jpg',
+    image: asset('images/pool-hero.jpg'),
     detailUrl: 'https://www.riolasvegas.com/rio-pool',
   },
   {
@@ -509,7 +511,7 @@ export const recreationItems: RecreationItem[] = [
     tag: 'Private reservations',
     description:
       'Elevate your pool experience with a private cabana or daybed, with specialty cocktails, frozen favorites, beers, breakfast bites and lunch options served poolside.',
-    image: 'images/pool-cabana.jpg',
+    image: asset('images/pool-cabana.jpg'),
     detailUrl: 'https://www.riolasvegas.com/rio-pool',
   },
   {
@@ -560,7 +562,7 @@ export const offers: Offer[] = [
     name: 'The New Year Sale: Save Up to 45%',
     description:
       'Ring in the New Year with unbeatable savings — 45% off newly renovated suites for your winter getaway to Rio Las Vegas.',
-    image: 'images/suite-strip-view.jpg',
+    image: asset('images/suite-strip-view.jpg'),
     ctaLabel: 'Unlock this rate',
     detailUrl: 'https://www.riolasvegas.com/offers/the-new-year-sale',
   },
@@ -569,7 +571,7 @@ export const offers: Offer[] = [
     name: 'New Year’s Eve Package',
     description:
       'Ring in 2027 at Rio Las Vegas. Book a Panoramic Suite for 180° fireworks views with optional VIP sparkling wine — only 70 suites available.',
-    image: 'images/skyline-rio-led.jpg',
+    image: asset('images/skyline-rio-led.jpg'),
     ctaLabel: 'Reserve the package',
     detailUrl: 'https://www.riolasvegas.com/offers/new-years-eve-package',
   },
@@ -578,7 +580,7 @@ export const offers: Offer[] = [
     name: 'The Vegas You Were Promised. Now 35% Off.',
     description:
       'Skip The Strip with 35% off Rio room rates, double the fun with 2-for-1 shows, off-strip drink deals and free parking.',
-    image: 'images/casino-baccarat.jpg',
+    image: asset('images/casino-baccarat.jpg'),
     ctaLabel: 'See the offer',
     detailUrl: 'https://www.riolasvegas.com/offers/skipthestrip',
   },
@@ -586,7 +588,7 @@ export const offers: Offer[] = [
     id: 'perfect-blend',
     name: 'The Perfect Blend Offer',
     description: 'Two nights of comfort, one complimentary bottle of wine — savor the perks on your next escape.',
-    image: 'images/dining-highstakes-table.jpg',
+    image: asset('images/dining-highstakes-table.jpg'),
     ctaLabel: 'Book the offer',
     detailUrl: 'https://www.riolasvegas.com/offers/the-perfect-blend-offer',
   },
@@ -595,7 +597,7 @@ export const offers: Offer[] = [
     name: 'Breakfast On Us Package',
     description:
       'Daily breakfast included, a brand-new Ipanema Tower suite, and World of Hyatt points earned when you book direct.',
-    image: 'images/dining-kitchen-table.jpg',
+    image: asset('images/dining-kitchen-table.jpg'),
     ctaLabel: 'Book direct',
     detailUrl: 'https://www.riolasvegas.com/offers/breakfast-on-us-package',
   },
@@ -610,24 +612,24 @@ export interface GalleryImage {
 }
 
 export const galleryImages: GalleryImage[] = [
-  { src: 'images/hero-exterior.jpg', alt: 'Guest in front of the glowing Rio marquee at dusk', caption: 'The Rio marquee at dusk' },
-  { src: 'images/skyline-rio-led.jpg', alt: 'Rio tower illuminated with pink LED lights against the evening sky', caption: 'The Rio light show on the Las Vegas skyline' },
-  { src: 'images/suite-strip-view.jpg', alt: 'King suite with corner tub and Strip-view windows', caption: 'Strip-view king suite' },
-  { src: 'images/casino-baccarat.jpg', alt: 'Three guests laughing at a baccarat table on the casino floor', caption: 'Table games on the casino floor' },
-  { src: 'images/pool-hero.jpg', alt: 'Guest walking past colorful umbrellas at the Ipanema Pool', caption: 'Ipanema Pool — 3-acre oasis' },
-  { src: 'images/show-wow-stage.jpg', alt: 'Performers on stage during WOW – The Vegas Spectacular', caption: 'WOW – The Vegas Spectacular' },
-  { src: 'images/dining-highstakes-view.jpg', alt: 'Tables set against an evening skyline view at High Stakes Vegas', caption: 'High Stakes Vegas, 50 stories up' },
-  { src: 'images/suite-king.jpg', alt: 'Newly remodeled king suite with seating area', caption: 'Newly remodeled king suite' },
-  { src: 'images/casino-high-limit.jpg', alt: 'High-limit slot machines on the casino floor', caption: 'High-limit slots' },
-  { src: 'images/pool-cabana.jpg', alt: 'Interior of a poolside cabana', caption: 'Poolside cabanas' },
-  { src: 'images/show-penn-teller.jpg', alt: 'The Penn & Teller theater during a performance', caption: 'Penn & Teller Theater' },
-  { src: 'images/dining-kitchen-table.jpg', alt: 'Plated dishes at The Kitchen Table', caption: 'The Kitchen Table' },
-  { src: 'images/casino-craps.jpg', alt: 'Craps and roulette action on the casino floor', caption: 'Craps & roulette' },
-  { src: 'images/suite-wide.jpg', alt: 'Wide view of a remodeled suite living space', caption: 'Suite living space' },
-  { src: 'images/skyline-rio.jpg', alt: 'Aerial view of the Rio towers on the Las Vegas skyline', caption: 'Rio on the skyline' },
-  { src: 'images/pool-wide.jpg', alt: 'Wide view of the pool deck with palms and loungers', caption: 'The pool deck' },
-  { src: 'images/dining-luckleys.jpg', alt: 'Sliders served at the resort’s tavern grill', caption: 'Tavern grill sliders' },
-  { src: 'images/show-penn-portrait.jpg', alt: 'Stage view inside the Penn & Teller theater', caption: 'Inside the Penn & Teller Theater' },
+  { src: asset('images/hero-exterior.jpg'), alt: 'Guest in front of the glowing Rio marquee at dusk', caption: 'The Rio marquee at dusk' },
+  { src: asset('images/skyline-rio-led.jpg'), alt: 'Rio tower illuminated with pink LED lights against the evening sky', caption: 'The Rio light show on the Las Vegas skyline' },
+  { src: asset('images/suite-strip-view.jpg'), alt: 'King suite with corner tub and Strip-view windows', caption: 'Strip-view king suite' },
+  { src: asset('images/casino-baccarat.jpg'), alt: 'Three guests laughing at a baccarat table on the casino floor', caption: 'Table games on the casino floor' },
+  { src: asset('images/pool-hero.jpg'), alt: 'Guest walking past colorful umbrellas at the Ipanema Pool', caption: 'Ipanema Pool — 3-acre oasis' },
+  { src: asset('images/show-wow-stage.jpg'), alt: 'Performers on stage during WOW – The Vegas Spectacular', caption: 'WOW – The Vegas Spectacular' },
+  { src: asset('images/dining-highstakes-view.jpg'), alt: 'Tables set against an evening skyline view at High Stakes Vegas', caption: 'High Stakes Vegas, 50 stories up' },
+  { src: asset('images/suite-king.jpg'), alt: 'Newly remodeled king suite with seating area', caption: 'Newly remodeled king suite' },
+  { src: asset('images/casino-high-limit.jpg'), alt: 'High-limit slot machines on the casino floor', caption: 'High-limit slots' },
+  { src: asset('images/pool-cabana.jpg'), alt: 'Interior of a poolside cabana', caption: 'Poolside cabanas' },
+  { src: asset('images/show-penn-teller.jpg'), alt: 'The Penn & Teller theater during a performance', caption: 'Penn & Teller Theater' },
+  { src: asset('images/dining-kitchen-table.jpg'), alt: 'Plated dishes at The Kitchen Table', caption: 'The Kitchen Table' },
+  { src: asset('images/casino-craps.jpg'), alt: 'Craps and roulette action on the casino floor', caption: 'Craps & roulette' },
+  { src: asset('images/suite-wide.jpg'), alt: 'Wide view of a remodeled suite living space', caption: 'Suite living space' },
+  { src: asset('images/skyline-rio.jpg'), alt: 'Aerial view of the Rio towers on the Las Vegas skyline', caption: 'Rio on the skyline' },
+  { src: asset('images/pool-wide.jpg'), alt: 'Wide view of the pool deck with palms and loungers', caption: 'The pool deck' },
+  { src: asset('images/dining-luckleys.jpg'), alt: 'Sliders served at the resort’s tavern grill', caption: 'Tavern grill sliders' },
+  { src: asset('images/show-penn-portrait.jpg'), alt: 'Stage view inside the Penn & Teller theater', caption: 'Inside the Penn & Teller Theater' },
 ];
 
 /* ---------------------------------------------------------------- home stats */

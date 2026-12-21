@@ -5,6 +5,7 @@ import { PageHero } from '../components/ui/PageHero';
 import { SectionHeading } from '../components/ui/SectionHeading';
 import { Reveal } from '../components/ui/Reveal';
 import { Accordion } from '../components/ui/Accordion';
+import { asset } from '../lib/asset';
 
 const boxOfficeEmail = 'rioboxoffice@riolasvegas.com';
 
@@ -41,7 +42,7 @@ export function Contact() {
         eyebrow="Contact"
         title="Come find us."
         lede={`${business.address.formatted} — a mile from The Strip, four miles from Harry Reid International Airport.`}
-        image="images/casino-dragon-lair.jpg"
+        image={asset('images/casino-dragon-lair.jpg')}
         imageAlt="Interior detail of the Rio casino floor"
       >
         <a
